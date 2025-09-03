@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Papa The Great Services</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    body {
+      background-color: #f0f4f8;
+      color: #1e293b;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: linear-gradient(135deg, #2563eb, #3b82f6);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+      clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    header img {
+      max-width: 120px;
+      margin-bottom: 20px;
+      transition: transform 0.3s ease;
+    }
+
+    header img:hover {
+      transform: rotate(-10deg) scale(1.1);
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 15px;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.2);
+    }
+
+    header p {
+      font-size: 1.2rem;
+      color: #e0f2fe;
+      margin-bottom: 30px;
+    }
+
+    main {
+      max-width: 1400px;
+      margin: -50px auto 40px;
+      padding: 0 20px;
+      text-align: center;
+      z-index: 10;
+      position: relative;
+    }
+
+    .intro {
+      font-size: 1.1rem;
+      margin-bottom: 40px;
+      color: #475569;
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .services {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .service-card {
+      background: white;
+      border-radius: 20px;
+      padding: 30px 20px;
+      width: 280px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      transition: transform 0.3s, box-shadow 0.3s;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-card::before {
+      content: '';
+      position: absolute;
+      width: 100%;
+      height: 0;
+      top: 0;
+      left: 0;
+      background: linear-gradient(45deg, #2563eb, #3b82f6);
+      opacity: 0.2;
+      transition: height 0.3s;
+      z-index: 0;
+    }
+
+    .service-card:hover::before {
+      height: 100%;
+    }
+
+    .service-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+    }
+
+    .service-card h3 {
+      font-size: 1.4rem;
+      margin-bottom: 12px;
+      color: #1e293b;
+      position: relative;
+      z-index: 1;
+    }
+
+    .service-card p {
+      color: #475569;
+      font-size: 0.95rem;
+      margin-bottom: 20px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #3b82f6;
+      color: white;
+      padding: 12px 22px;
+      border-radius: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      margin: 5px;
+      transition: transform 0.2s, background-color 0.2s;
+      position: relative;
+      z-index: 1;
+    }
+
+    .btn:hover {
+      background: #1e40af;
+      transform: translateY(-3px) scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px 0;
+      background-color: #1e293b;
+      color: #cbd5e1;
+      font-size: 0.95rem;
+    }
+
+    /* subtle floating animation for cards */
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-5px); }
+      100% { transform: translateY(0); }
+    }
+
+    .service-card:hover {
+      animation: float 1s ease-in-out infinite;
+    }
+
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="logo/logo.png" alt="Papa The Great Services Logo">
+  <h1>Papa The Great Services</h1>
+  <p>Your premium choice for Air Conditioning, Refrigeration, and Electrical Tubing & Wiring</p>
+</header>
+
+<main>
+  <div class="intro">
+    Welcome to <strong>Papa The Great Services</strong> — we bring quality, professionalism, and reliability. Choose your service below and get in touch instantly via Call or WhatsApp.
+  </div>
+
+  <div class="services">
+    <div class="service-card">
+      <h3>Air Conditioning</h3>
+      <p>Installation, repair, and maintenance for all types of AC systems.</p>
+      <a href="tel:+263777011466" class="btn">Call Now</a>
+      <a href="https://wa.me/263777011466?text=Hello%2C%20I%20would%20like%20Papa%20The%20Great%20Services%20for%20Air%20Conditioning%20service." target="_blank" class="btn">WhatsApp</a>
+    </div>
+
+    <div class="service-card">
+      <h3>Refrigeration</h3>
+      <p>Repair and servicing of refrigerators, freezers, and cold rooms.</p>
+      <a href="tel:+263777011466" class="btn">Call Now</a>
+      <a href="https://wa.me/263777011466?text=Hello%2C%20I%20would%20like%20Papa%20The%20Great%20Services%20for%20Refrigeration%20service." target="_blank" class="btn">WhatsApp</a>
+    </div>
+
+    <div class="service-card">
+      <h3>Electrical Tubing & Wiring</h3>
+      <p>Professional electrical installation, wiring, and maintenance services.</p>
+      <a href="tel:+263777011466" class="btn">Call Now</a>
+      <a href="https://wa.me/263777011466?text=Hello%2C%20I%20would%20like%20Papa%20The%20Great%20Services%20for%20Electrical%20Tubing%20and%20Wiring%20service." target="_blank" class="btn">WhatsApp</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  &copy; 2025 Papa The Great Services. All rights reserved.
+</footer>
+
+</body>
+</html>
